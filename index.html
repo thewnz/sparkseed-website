@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sparkseed 火种 · 本地多智能体科研桌面工作台</title>
+    <meta
+      name="description"
+      content="Sparkseed（火种）v0.7.3 — 面向科研人员、高校课题组与企业研发团队的 100% 本地优先多智能体科研桌面工作台。集离线快记、苏格拉底思辨、18 源双语 PDF 研读、LaTeX 学术写作、双链笔记与双引擎矢量制图于一体。"
+    />
+    <link rel="icon" type="image/png" href="./media/brand-mark.png" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sparkseed-site-theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.dataset.theme = saved;
+          } else {
+            document.documentElement.dataset.theme = 'light';
+          }
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
