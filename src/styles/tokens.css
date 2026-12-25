@@ -1,12 +1,12 @@
 :root,
 :root[data-theme='light'] {
   color-scheme: light;
-  --bg: #f6f4ef;
-  --bg-band: #f0ede5;
-  --bg-elevated: #fcfbfa;
-  --bg-subtle: #efece4;
-  --bg-inset: #e8e4da;
-  --bg-header: rgba(246, 244, 239, 0.88);
+  --bg: #f9f8f5;
+  --bg-band: #f3f1ec;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f1efe9;
+  --bg-inset: #eae7df;
+  --bg-header: rgba(249, 248, 245, 0.88);
 
   --ink: #18181b;
   --ink-secondary: #4a4a52;
