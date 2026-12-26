@@ -1,11 +1,11 @@
 export const LINKS = {
-  source: 'https://github.com/thewnz/sparkseed/archive/refs/tags/v0.7.4.zip',
+  source: 'https://github.com/thewnz/sparkseed/archive/refs/tags/v0.7.5.zip',
   repo: 'https://github.com/thewnz/sparkseed',
   latestRelease: 'https://github.com/thewnz/sparkseed/releases/latest',
   allReleases: 'https://github.com/thewnz/sparkseed/releases',
-  winInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.4/Sparkseed-0.7.4.exe',
-  macArmInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.4/Sparkseed-0.7.4-mac-arm64.dmg',
-  macX64Installer: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.4/Sparkseed-0.7.4-mac-x64.dmg',
+  winInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-0.7.5.exe',
+  macArmInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-0.7.5-mac-arm64.dmg',
+  macX64Installer: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-0.7.5-mac-x64.dmg',
 };
 
 export const CONTENT = {
@@ -20,7 +20,7 @@ export const CONTENT = {
       { id: 'download', label: '下载' },
     ],
     actions: {
-      downloadShort: '下载 v0.7.4',
+      downloadShort: '下载 v0.7.5',
       github: 'GitHub',
       toggleLang: 'EN',
       lightMode: '切换至浅色主题',
@@ -31,16 +31,16 @@ export const CONTENT = {
       copied: '已复制',
     },
     hero: {
-      badge: 'v0.7.4 · Windows & macOS 原生桌面端',
+      badge: 'v0.7.5 · Windows & macOS 原生桌面端',
       title: '本地多智能体科研桌面工作台',
       lead: '把灵感捕捉、文献精读、LaTeX 写作与科研绘图，收束进一个 100% 本地优先的科研工作台。',
-      primaryCta: '下载 v0.7.4',
+      primaryCta: '下载 v0.7.5',
       secondaryCta: 'GitHub 源码',
       platformNote: 'Windows 10/11 & macOS · 断网可用 · 零云端上传',
       metrics: [
         { value: '18 源', label: '并发学术检索' },
         { value: '9 大工作舱', label: '全流程原生集成' },
-        { value: '319 项', label: '自动化测试通过' },
+        { value: '322 项', label: '自动化测试通过' },
         { value: '100% 本地', label: 'SQLite 加密存储' },
       ],
       previews: [
@@ -85,7 +85,7 @@ export const CONTENT = {
           icon: 'bot',
           title: '三栏 Agent 工作台',
           sub: '分支回退 · 写操作审批',
-          tag: 'v0.7.4 升级',
+          tag: 'v0.7.5 升级',
           image: './media/ss_v072_agent.png',
           summary: '在本地沙箱内协同完成调研与整理，随时截停、分叉或回退。',
           points: [
@@ -99,7 +99,7 @@ export const CONTENT = {
           icon: 'file-text',
           title: 'LaTeX 学术写作台',
           sub: '文献联动 · 实时 PDF',
-          tag: 'v0.7.4 升级',
+          tag: 'v0.7.5 升级',
           image: './media/ss_v072_latex.png',
           summary: '在文献库内原生撰写与编译论文，零门槛与专业源码自由切换。',
           points: [
@@ -211,7 +211,7 @@ export const CONTENT = {
     compare: {
       title: '为什么选择 Sparkseed？',
       desc: '用一个本地原生工作台，替代六七个彼此割裂的科研工具。',
-      headers: ['核心能力', 'Sparkseed v0.7.4', '通用对话 AI', '传统文献软件', '双链笔记'],
+      headers: ['核心能力', 'Sparkseed v0.7.5', '通用对话 AI', '传统文献软件', '双链笔记'],
       rows: [
         {
           stage: '离线快记与思辨',
@@ -311,14 +311,14 @@ export const CONTENT = {
       ],
     },
     download: {
-      title: '下载 Sparkseed v0.7.4',
+      title: '下载 Sparkseed v0.7.5',
       desc: '快记、PDF 研读、双链笔记与 Draw.io 画板 100% 离线可用，按需接入 AI 算力。',
       cards: [
         {
           platform: 'Windows 10 / 11',
           arch: 'x64 · NSIS',
-          file: 'Sparkseed-0.7.4.exe',
-          note: '支持自定义安装路径，卸载保留本地数据。',
+          file: 'Sparkseed-0.7.5.exe',
+          note: '支持自定义安装路径与卸载保留数据；内置应用内更新推送，后续版本一键升级无需再回官网下载。',
           cta: '下载 Windows 版',
           href: LINKS.winInstaller,
           recommended: true,
@@ -326,7 +326,7 @@ export const CONTENT = {
         {
           platform: 'macOS Apple Silicon',
           arch: 'arm64 · DMG',
-          file: 'Sparkseed-0.7.4-mac-arm64.dmg',
+          file: 'Sparkseed-0.7.5-mac-arm64.dmg',
           note: 'M1 / M2 / M3 / M4 原生构建，拖入 Applications 即可。',
           cta: '下载 Apple Silicon 版',
           href: LINKS.macArmInstaller,
@@ -335,7 +335,7 @@ export const CONTENT = {
         {
           platform: 'macOS Intel',
           arch: 'x64 · DMG',
-          file: 'Sparkseed-0.7.4-mac-x64.dmg',
+          file: 'Sparkseed-0.7.5-mac-x64.dmg',
           note: 'Intel Mac 原生构建，同步提供 DMG 与 ZIP。',
           cta: '下载 Intel 版',
           href: LINKS.macX64Installer,
@@ -373,7 +373,7 @@ export const CONTENT = {
       ],
     },
     footer: {
-      tagline: 'Sparkseed 火种 v0.7.4',
+      tagline: 'Sparkseed 火种 v0.7.5',
       sub: '100% 本地优先 · Windows & macOS 原生科研工作台',
       links: [
         { label: 'GitHub', href: LINKS.repo },
@@ -393,7 +393,7 @@ export const CONTENT = {
       { id: 'download', label: 'Download' },
     ],
     actions: {
-      downloadShort: 'Download v0.7.4',
+      downloadShort: 'Download v0.7.5',
       github: 'GitHub',
       toggleLang: '中文',
       lightMode: 'Switch to light theme',
@@ -404,16 +404,16 @@ export const CONTENT = {
       copied: 'Copied',
     },
     hero: {
-      badge: 'v0.7.4 · Native Desktop for Windows & macOS',
+      badge: 'v0.7.5 · Native Desktop for Windows & macOS',
       title: 'A Local-First Multi-Agent Research Workbench',
       lead: 'Capture ideas, read papers bilingually, write in LaTeX, and draw publication vectors—all inside one 100% local workbench.',
-      primaryCta: 'Download v0.7.4',
+      primaryCta: 'Download v0.7.5',
       secondaryCta: 'View on GitHub',
       platformNote: 'Windows 10/11 & macOS · Works offline · Zero cloud uploads',
       metrics: [
         { value: '18 Sources', label: 'Concurrent paper search' },
         { value: '9 Workspaces', label: 'End-to-end native modules' },
-        { value: '319 Tests', label: 'Automated suite passing' },
+        { value: '322 Tests', label: 'Automated suite passing' },
         { value: '100% Local', label: 'Encrypted SQLite storage' },
       ],
       previews: [
@@ -458,7 +458,7 @@ export const CONTENT = {
           icon: 'bot',
           title: '3-Column Agent Workbench',
           sub: 'Branch & Rewind · Write Approvals',
-          tag: 'v0.7.4',
+          tag: 'v0.7.5',
           image: './media/ss_v072_agent.png',
           summary: 'Collaborate with guarded local agents—interrupt, branch, or rewind anytime.',
           points: [
@@ -472,7 +472,7 @@ export const CONTENT = {
           icon: 'file-text',
           title: 'LaTeX Academic Writing',
           sub: 'Library \\cite{} · Live PDF',
-          tag: 'v0.7.4',
+          tag: 'v0.7.5',
           image: './media/ss_v072_latex.png',
           summary: 'Write and compile directly inside your local paper library.',
           points: [
@@ -584,7 +584,7 @@ export const CONTENT = {
     compare: {
       title: 'Why Sparkseed?',
       desc: 'Replace six fragmented tools with one cohesive local-first desktop workbench.',
-      headers: ['Capability', 'Sparkseed v0.7.4', 'Generic Chat AI', 'Reference Apps', 'Linked Notes'],
+      headers: ['Capability', 'Sparkseed v0.7.5', 'Generic Chat AI', 'Reference Apps', 'Linked Notes'],
       rows: [
         {
           stage: 'Offline Capture & Critique',
@@ -684,14 +684,14 @@ export const CONTENT = {
       ],
     },
     download: {
-      title: 'Download Sparkseed v0.7.4',
+      title: 'Download Sparkseed v0.7.5',
       desc: 'Capture, PDF reading, linked notes, and Draw.io work 100% offline. Connect AI whenever you need it.',
       cards: [
         {
           platform: 'Windows 10 / 11',
           arch: 'x64 · NSIS',
-          file: 'Sparkseed-0.7.4.exe',
-          note: 'Custom install path; keeps local data on uninstall.',
+          file: 'Sparkseed-0.7.5.exe',
+          note: 'Custom install path & local data preservation; built-in in-app update push for future releases.',
           cta: 'Download for Windows',
           href: LINKS.winInstaller,
           recommended: true,
@@ -699,7 +699,7 @@ export const CONTENT = {
         {
           platform: 'macOS Apple Silicon',
           arch: 'arm64 · DMG',
-          file: 'Sparkseed-0.7.4-mac-arm64.dmg',
+          file: 'Sparkseed-0.7.5-mac-arm64.dmg',
           note: 'Native M1–M4 build. Drag into /Applications to run.',
           cta: 'Download Apple Silicon',
           href: LINKS.macArmInstaller,
@@ -708,7 +708,7 @@ export const CONTENT = {
         {
           platform: 'macOS Intel',
           arch: 'x64 · DMG',
-          file: 'Sparkseed-0.7.4-mac-x64.dmg',
+          file: 'Sparkseed-0.7.5-mac-x64.dmg',
           note: 'Native x64 build, available as DMG and ZIP.',
           cta: 'Download Intel Mac',
           href: LINKS.macX64Installer,
@@ -746,7 +746,7 @@ export const CONTENT = {
       ],
     },
     footer: {
-      tagline: 'Sparkseed v0.7.4',
+      tagline: 'Sparkseed v0.7.5',
       sub: '100% Local-First · Native Desktop for Windows & macOS',
       links: [
         { label: 'GitHub', href: LINKS.repo },
