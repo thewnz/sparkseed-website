@@ -1039,16 +1039,21 @@ export default function App() {
               ))}
             </div>
 
+            <h3 className="download-group-label">{t.download.setupTitle}</h3>
             <div className="command-grid">
               {t.download.commands.map((cmd) => (
                 <div key={cmd.title} className="command-card">
                   <div className="command-head">
                     <span className="command-title">{cmd.title}</span>
-                    <CopyButton text={cmd.code} labels={t.actions} />
+                    {cmd.code && <CopyButton text={cmd.code} labels={t.actions} />}
                   </div>
-                  <pre className="code-block">
-                    <code>{cmd.code}</code>
-                  </pre>
+                  {cmd.code ? (
+                    <pre className="code-block">
+                      <code>{cmd.code}</code>
+                    </pre>
+                  ) : (
+                    <p className="command-note">{cmd.note}</p>
+                  )}
                 </div>
               ))}
             </div>
