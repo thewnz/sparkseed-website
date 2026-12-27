@@ -1,14 +1,15 @@
 export const LINKS = {
-  source: 'https://github.com/thewnz/sparkseed/archive/refs/tags/v0.7.5.zip',
+  source: 'https://github.com/thewnz/sparkseed/archive/refs/tags/v0.7.6.zip',
   repo: 'https://github.com/thewnz/sparkseed',
   latestRelease: 'https://github.com/thewnz/sparkseed/releases/latest',
   allReleases: 'https://github.com/thewnz/sparkseed/releases',
-  winInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-0.7.5.exe',
+  winInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.6/Sparkseed-0.7.6.exe',
+  // macOS binaries are built on macOS runners; keep safe live v0.7.5 links until macOS v0.7.6 is built
   macArmInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-0.7.5-mac-arm64.dmg',
   macX64Installer: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-0.7.5-mac-x64.dmg',
-  androidApk: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-Mobile-0.7.5-android-debug.apk',
-  mobilePwa: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-Mobile-0.7.5-PWA.zip',
-  mobileChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/SHA256SUMS-mobile.txt',
+  androidApk: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.6/Sparkseed-Mobile-0.7.6-android-debug.apk',
+  mobilePwa: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.6/Sparkseed-Mobile-0.7.6-PWA.zip',
+  mobileChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.6/SHA256SUMS-mobile.txt',
 };
 
 export const CONTENT = {
@@ -23,7 +24,7 @@ export const CONTENT = {
       { id: 'download', label: '下载' },
     ],
     actions: {
-      downloadShort: '下载 v0.7.5',
+      downloadShort: '下载 v0.7.6',
       github: 'GitHub',
       toggleLang: 'EN',
       lightMode: '切换至浅色主题',
@@ -34,10 +35,10 @@ export const CONTENT = {
       copied: '已复制',
     },
     hero: {
-      badge: 'v0.7.5 · 桌面 / 平板 / 手机全端可用',
+      badge: 'v0.7.6 · 桌面 / 平板 / 手机全端可用',
       title: '本地多智能体科研桌面工作台',
       lead: '把灵感捕捉、文献精读、LaTeX 写作与科研绘图，收束进一个 100% 本地优先的科研工作台。',
-      primaryCta: '下载 v0.7.5',
+      primaryCta: '下载 v0.7.6',
       secondaryCta: 'GitHub 源码',
       platformNote: 'Windows / macOS / Android 手机与平板 / iPad PWA · 断网可用 · 零云端上传',
       metrics: [
@@ -214,7 +215,7 @@ export const CONTENT = {
     compare: {
       title: '为什么选择 Sparkseed？',
       desc: '用一个本地原生工作台，替代六七个彼此割裂的科研工具。',
-      headers: ['核心能力', 'Sparkseed v0.7.5', '通用对话 AI', '传统文献软件', '双链笔记'],
+      headers: ['核心能力', 'Sparkseed v0.7.6', '通用对话 AI', '传统文献软件', '双链笔记'],
       rows: [
         {
           stage: '离线快记与思辨',
@@ -314,7 +315,7 @@ export const CONTENT = {
       ],
     },
     download: {
-      title: '下载 Sparkseed v0.7.5',
+      title: '下载 Sparkseed v0.7.6',
       desc: '桌面端、平板端与手机端均支持离线阅读与本地存储，按需接入 AI 算力。',
       desktopGroup: '桌面端（Windows & macOS）',
       mobileGroup: '平板端 & 手机端（Android / iPad / iPhone）',
@@ -331,7 +332,7 @@ export const CONTENT = {
           statKey: 'win',
           platform: 'Windows 10 / 11',
           arch: 'x64 · NSIS',
-          file: 'Sparkseed-0.7.5.exe',
+          file: 'Sparkseed-0.7.6.exe',
           note: '支持自定义安装路径与卸载保留数据；内置应用内更新推送，后续版本一键升级无需再回官网下载。',
           cta: '下载 Windows 版',
           href: LINKS.winInstaller,
@@ -340,7 +341,7 @@ export const CONTENT = {
         {
           statKey: 'macArm',
           platform: 'macOS Apple Silicon',
-          arch: 'arm64 · DMG',
+          arch: 'arm64 · DMG（v0.7.5）',
           file: 'Sparkseed-0.7.5-mac-arm64.dmg',
           note: 'M1 / M2 / M3 / M4 原生构建，拖入 Applications 即可。',
           cta: '下载 Apple Silicon 版',
@@ -350,7 +351,7 @@ export const CONTENT = {
         {
           statKey: 'macX64',
           platform: 'macOS Intel',
-          arch: 'x64 · DMG',
+          arch: 'x64 · DMG（v0.7.5）',
           file: 'Sparkseed-0.7.5-mac-x64.dmg',
           note: 'Intel Mac 原生构建，同步提供 DMG 与 ZIP。',
           cta: '下载 Intel 版',
@@ -362,8 +363,8 @@ export const CONTENT = {
         {
           statKey: 'android',
           platform: 'Android 手机 & 平板',
-          arch: 'APK · 19.96 MB · v79',
-          file: 'Sparkseed-Mobile-0.7.5-android-debug.apk',
+          arch: 'APK · v0.7.6 · build 80',
+          file: 'Sparkseed-Mobile-0.7.6-android-debug.apk',
           note: '完全独立运行，内置 API Key 直连内核（无跨域限制）；平板自动沿用桌面布局，手机采用 5 栏底栏与一键全文翻译入库问答。',
           cta: '下载 Android / 平板 APK',
           href: LINKS.androidApk,
@@ -372,8 +373,8 @@ export const CONTENT = {
         {
           statKey: 'pwa',
           platform: 'iPad / iPhone / 通用离线版',
-          arch: 'PWA ZIP · 15.62 MB',
-          file: 'Sparkseed-Mobile-0.7.5-PWA.zip',
+          arch: 'PWA ZIP · v0.7.6',
+          file: 'Sparkseed-Mobile-0.7.6-PWA.zip',
           note: '适配 iPadOS / iOS / 任意手机浏览器，解压后本地启动或部署到静态托管即可添加到主屏幕离线使用。',
           cta: '下载 PWA 离线包',
           href: LINKS.mobilePwa,
@@ -411,7 +412,7 @@ export const CONTENT = {
       ],
     },
     footer: {
-      tagline: 'Sparkseed 火种 v0.7.5',
+      tagline: 'Sparkseed 火种 v0.7.6',
       sub: '100% 本地优先 · Windows / macOS / Android 平板与手机全端工作台',
       links: [
         { label: 'GitHub', href: LINKS.repo },
@@ -431,7 +432,7 @@ export const CONTENT = {
       { id: 'download', label: 'Download' },
     ],
     actions: {
-      downloadShort: 'Download v0.7.5',
+      downloadShort: 'Download v0.7.6',
       github: 'GitHub',
       toggleLang: '中文',
       lightMode: 'Switch to light theme',
@@ -442,10 +443,10 @@ export const CONTENT = {
       copied: 'Copied',
     },
     hero: {
-      badge: 'v0.7.5 · Desktop, Tablet & Mobile',
+      badge: 'v0.7.6 · Desktop, Tablet & Mobile',
       title: 'A Local-First Multi-Agent Research Workbench',
       lead: 'Capture ideas, read papers bilingually, write in LaTeX, and draw publication vectors—all inside one 100% local workbench.',
-      primaryCta: 'Download v0.7.5',
+      primaryCta: 'Download v0.7.6',
       secondaryCta: 'View on GitHub',
       platformNote: 'Windows / macOS / Android Phone & Pad / iPad PWA · Offline-ready',
       metrics: [
@@ -622,7 +623,7 @@ export const CONTENT = {
     compare: {
       title: 'Why Sparkseed?',
       desc: 'Replace six fragmented tools with one cohesive local-first desktop workbench.',
-      headers: ['Capability', 'Sparkseed v0.7.5', 'Generic Chat AI', 'Reference Apps', 'Linked Notes'],
+      headers: ['Capability', 'Sparkseed v0.7.6', 'Generic Chat AI', 'Reference Apps', 'Linked Notes'],
       rows: [
         {
           stage: 'Offline Capture & Critique',
@@ -722,7 +723,7 @@ export const CONTENT = {
       ],
     },
     download: {
-      title: 'Download Sparkseed v0.7.5',
+      title: 'Download Sparkseed v0.7.6',
       desc: 'Desktop, tablet, and phone builds support offline reading and local storage. Connect AI whenever you need it.',
       desktopGroup: 'Desktop (Windows & macOS)',
       mobileGroup: 'Tablet & Phone (Android / iPad / iPhone)',
@@ -739,7 +740,7 @@ export const CONTENT = {
           statKey: 'win',
           platform: 'Windows 10 / 11',
           arch: 'x64 · NSIS',
-          file: 'Sparkseed-0.7.5.exe',
+          file: 'Sparkseed-0.7.6.exe',
           note: 'Custom install path & local data preservation; built-in in-app update push for future releases.',
           cta: 'Download for Windows',
           href: LINKS.winInstaller,
@@ -748,7 +749,7 @@ export const CONTENT = {
         {
           statKey: 'macArm',
           platform: 'macOS Apple Silicon',
-          arch: 'arm64 · DMG',
+          arch: 'arm64 · DMG（v0.7.5）',
           file: 'Sparkseed-0.7.5-mac-arm64.dmg',
           note: 'Native M1–M4 build. Drag into /Applications to run.',
           cta: 'Download Apple Silicon',
@@ -758,7 +759,7 @@ export const CONTENT = {
         {
           statKey: 'macX64',
           platform: 'macOS Intel',
-          arch: 'x64 · DMG',
+          arch: 'x64 · DMG（v0.7.5）',
           file: 'Sparkseed-0.7.5-mac-x64.dmg',
           note: 'Native x64 build, available as DMG and ZIP.',
           cta: 'Download Intel Mac',
@@ -770,8 +771,8 @@ export const CONTENT = {
         {
           statKey: 'android',
           platform: 'Android Phone & Pad',
-          arch: 'APK · 19.96 MB · v79',
-          file: 'Sparkseed-Mobile-0.7.5-android-debug.apk',
+          arch: 'APK · v0.7.6 · build 80',
+          file: 'Sparkseed-Mobile-0.7.6-android-debug.apk',
           note: 'Fully standalone with built-in API-Key LLM engine (no CORS limits). Tablets inherit desktop layout; phones feature a 5-tab bar and full-paper translation Q&A.',
           cta: 'Download Android / Pad APK',
           href: LINKS.androidApk,
@@ -780,8 +781,8 @@ export const CONTENT = {
         {
           statKey: 'pwa',
           platform: 'iPad / iPhone / Universal PWA',
-          arch: 'PWA ZIP · 15.62 MB',
-          file: 'Sparkseed-Mobile-0.7.5-PWA.zip',
+          arch: 'PWA ZIP · v0.7.6',
+          file: 'Sparkseed-Mobile-0.7.6-PWA.zip',
           note: 'Works on iPadOS, iOS, and mobile browsers. Serve locally or host statically to install to home screen with offline shell caching.',
           cta: 'Download PWA Package',
           href: LINKS.mobilePwa,
@@ -819,7 +820,7 @@ export const CONTENT = {
       ],
     },
     footer: {
-      tagline: 'Sparkseed v0.7.5',
+      tagline: 'Sparkseed v0.7.6',
       sub: '100% Local-First · Windows, macOS, Android Phone & Tablet',
       links: [
         { label: 'GitHub', href: LINKS.repo },

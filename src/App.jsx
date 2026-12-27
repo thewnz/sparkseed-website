@@ -192,7 +192,7 @@ export default function App() {
           <a href="#top" className="brand-link">
             <img src="./media/brand-mark.png" alt="Sparkseed" className="brand-mark" />
             <span className="brand-name">{t.brandName}</span>
-            <span className="brand-version tabular">v0.7.5</span>
+            <span className="brand-version tabular">v0.7.6</span>
           </a>
 
           <nav className="header-nav" aria-label="Primary">
@@ -367,7 +367,7 @@ export default function App() {
               <div className="workbench-caption">
                 <span>{currentHeroPreview.caption}</span>
                 <span className="tabular" style={{ color: 'var(--ink-muted)', flexShrink: 0 }}>
-                  Sparkseed v0.7.5
+                  Sparkseed v0.7.6
                 </span>
               </div>
             </div>
@@ -604,7 +604,7 @@ export default function App() {
                   onClick={() => handleDownloadClick('source')}
                 >
                   <Download size={15} aria-hidden="true" />
-                  <span>{lang === 'zh' ? '下载 v0.7.5 源码 · ZIP' : 'Download v0.7.5 source · ZIP'}</span>
+                  <span>{lang === 'zh' ? '下载 v0.7.6 源码 · ZIP' : 'Download v0.7.6 source · ZIP'}</span>
                 </a>
                 <a
                   className="btn btn-md btn-secondary"
