@@ -9,6 +9,7 @@ import {
   Cpu,
   Download,
   ExternalLink,
+  Eye,
   FileText,
   FolderTree,
   Maximize2,
@@ -19,12 +20,14 @@ import {
   PenTool,
   Shapes,
   ShieldCheck,
+  Smartphone,
   Sparkles,
   Sun,
   X,
 } from 'lucide-react';
 import { CONTENT, LINKS } from './data/content.js';
 import DrawioPreview from './components/DrawioPreview.jsx';
+import { formatStatNumber, loadAndTrackSiteStats, trackDownloadClick } from './analytics.js';
 
 const ICON_MAP = {
   bot: Bot,
@@ -109,8 +112,45 @@ export default function App() {
   const [activeLayer, setActiveLayer] = useState('L4');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [lightbox, setLightbox] = useState(null);
+  const [stats, setStats] = useState({ visits: null, downloads: null, perKey: {}, ready: false });
 
   const t = CONTENT[lang];
+
+  useEffect(() => {
+    let active = true;
+    void loadAndTrackSiteStats().then((result) => {
+      if (active) setStats(result);
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  function handleDownloadClick(statKey) {
+    setStats((prev) => ({
+      ...prev,
+      downloads: Number.isFinite(prev.downloads) ? prev.downloads + 1 : 1,
+      perKey: {
+        ...prev.perKey,
+        ...(statKey
+          ? { [statKey]: Number.isFinite(prev.perKey?.[statKey]) ? prev.perKey[statKey] + 1 : 1 }
+          : {}),
+      },
+      ready: true,
+    }));
+    void trackDownloadClick(statKey).then((res) => {
+      setStats((prev) => ({
+        ...prev,
+        downloads: Number.isFinite(res.total) ? Math.max(prev.downloads || 0, res.total) : prev.downloads,
+        perKey: {
+          ...prev.perKey,
+          ...(statKey && Number.isFinite(res.item)
+            ? { [statKey]: Math.max(prev.perKey?.[statKey] || 0, res.item) }
+            : {}),
+        },
+      }));
+    });
+  }
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -557,12 +597,45 @@ export default function App() {
             <div className="section-head">
               <h2 className="section-title">{t.download.title}</h2>
               <p className="section-desc">{t.download.desc}</p>
-              <a className="btn btn-md btn-secondary" href={LINKS.source}>
-                <Download size={15} aria-hidden="true" />
-                {lang === 'zh' ? '下载 v0.7.5 源码 · ZIP' : 'Download v0.7.5 source · ZIP'}
-              </a>
+              <div className="download-head-actions">
+                <a
+                  className="btn btn-md btn-secondary"
+                  href={LINKS.source}
+                  onClick={() => handleDownloadClick('source')}
+                >
+                  <Download size={15} aria-hidden="true" />
+                  <span>{lang === 'zh' ? '下载 v0.7.5 源码 · ZIP' : 'Download v0.7.5 source · ZIP'}</span>
+                </a>
+                <a
+                  className="btn btn-md btn-secondary"
+                  href={LINKS.mobileChecksums}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <ShieldCheck size={15} aria-hidden="true" />
+                  <span>{t.download.checksumLabel}</span>
+                </a>
+              </div>
             </div>
 
+            <div className="site-stats-bar" aria-live="polite">
+              <div className="site-stat-item">
+                <Eye size={15} aria-hidden="true" />
+                <span>{t.download.statsLabels.visits}</span>
+                <strong className="tabular">{formatStatNumber(stats.visits)}</strong>
+              </div>
+              <span className="site-stat-divider" aria-hidden="true" />
+              <div className="site-stat-item">
+                <Download size={15} aria-hidden="true" />
+                <span>{t.download.statsLabels.downloads}</span>
+                <strong className="tabular">{formatStatNumber(stats.downloads)}</strong>
+              </div>
+              <span className="site-stat-hint">
+                {stats.ready ? t.download.statsLabels.privacyHint : t.download.statsLabels.loading}
+              </span>
+            </div>
+
+            <h3 className="download-group-label">{t.download.desktopGroup}</h3>
             <div className="download-grid">
               {t.download.cards.map((card) => (
                 <div
@@ -575,15 +648,60 @@ export default function App() {
                   </div>
                   <p className="download-file">{card.file}</p>
                   <p className="download-note">{card.note}</p>
-                  <a
-                    href={card.href}
-                    target="_blank"
-                    rel="noreferrer"
-                    className={`btn btn-md ${card.recommended ? 'btn-primary' : 'btn-secondary'}`}
-                  >
-                    <Download size={15} aria-hidden="true" />
-                    <span>{card.cta}</span>
-                  </a>
+                  <div className="download-card-foot">
+                    <a
+                      href={card.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={`btn btn-md ${card.recommended ? 'btn-primary' : 'btn-secondary'}`}
+                      onClick={() => handleDownloadClick(card.statKey)}
+                    >
+                      <Download size={15} aria-hidden="true" />
+                      <span>{card.cta}</span>
+                    </a>
+                    {Number.isFinite(stats.perKey?.[card.statKey]) && (
+                      <span className="download-count-badge tabular">
+                        {formatStatNumber(stats.perKey[card.statKey])} {t.download.statsLabels.cardCount}
+                      </span>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <h3 className="download-group-label">
+              <Smartphone size={15} aria-hidden="true" />
+              <span>{t.download.mobileGroup}</span>
+            </h3>
+            <div className="download-grid download-grid-mobile">
+              {t.download.mobileCards.map((card) => (
+                <div
+                  key={card.platform}
+                  className={`download-card ${card.recommended ? 'recommended' : ''}`}
+                >
+                  <div className="download-head">
+                    <h3>{card.platform}</h3>
+                    <span className="download-arch">{card.arch}</span>
+                  </div>
+                  <p className="download-file">{card.file}</p>
+                  <p className="download-note">{card.note}</p>
+                  <div className="download-card-foot">
+                    <a
+                      href={card.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={`btn btn-md ${card.recommended ? 'btn-primary' : 'btn-secondary'}`}
+                      onClick={() => handleDownloadClick(card.statKey)}
+                    >
+                      <Download size={15} aria-hidden="true" />
+                      <span>{card.cta}</span>
+                    </a>
+                    {Number.isFinite(stats.perKey?.[card.statKey]) && (
+                      <span className="download-count-badge tabular">
+                        {formatStatNumber(stats.perKey[card.statKey])} {t.download.statsLabels.cardCount}
+                      </span>
+                    )}
+                  </div>
                 </div>
               ))}
             </div>
@@ -635,6 +753,9 @@ export default function App() {
           </div>
 
           <div className="footer-links">
+            <span className="footer-stats-chip tabular">
+              {t.download.statsLabels.visits} {formatStatNumber(stats.visits)} · {t.download.statsLabels.downloads} {formatStatNumber(stats.downloads)}
+            </span>
             {t.footer.links.map((link) => (
               <a key={link.label} href={link.href} target="_blank" rel="noreferrer">
                 {link.label}

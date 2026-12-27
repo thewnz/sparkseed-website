@@ -6,6 +6,9 @@ export const LINKS = {
   winInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-0.7.5.exe',
   macArmInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-0.7.5-mac-arm64.dmg',
   macX64Installer: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-0.7.5-mac-x64.dmg',
+  androidApk: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-Mobile-0.7.5-android-debug.apk',
+  mobilePwa: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/Sparkseed-Mobile-0.7.5-PWA.zip',
+  mobileChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.7.5/SHA256SUMS-mobile.txt',
 };
 
 export const CONTENT = {
@@ -31,17 +34,17 @@ export const CONTENT = {
       copied: '已复制',
     },
     hero: {
-      badge: 'v0.7.5 · Windows & macOS 原生桌面端',
+      badge: 'v0.7.5 · 桌面 / 平板 / 手机全端可用',
       title: '本地多智能体科研桌面工作台',
       lead: '把灵感捕捉、文献精读、LaTeX 写作与科研绘图，收束进一个 100% 本地优先的科研工作台。',
       primaryCta: '下载 v0.7.5',
       secondaryCta: 'GitHub 源码',
-      platformNote: 'Windows 10/11 & macOS · 断网可用 · 零云端上传',
+      platformNote: 'Windows / macOS / Android 手机与平板 / iPad PWA · 断网可用 · 零云端上传',
       metrics: [
         { value: '18 源', label: '并发学术检索' },
         { value: '9 大工作舱', label: '全流程原生集成' },
-        { value: '322 项', label: '自动化测试通过' },
-        { value: '100% 本地', label: 'SQLite 加密存储' },
+        { value: '337 项', label: '自动化测试通过' },
+        { value: '三端同步', label: '电脑 / 平板 / 手机' },
       ],
       previews: [
         {
@@ -312,9 +315,20 @@ export const CONTENT = {
     },
     download: {
       title: '下载 Sparkseed v0.7.5',
-      desc: '快记、PDF 研读、双链笔记与 Draw.io 画板 100% 离线可用，按需接入 AI 算力。',
+      desc: '桌面端、平板端与手机端均支持离线阅读与本地存储，按需接入 AI 算力。',
+      desktopGroup: '桌面端（Windows & macOS）',
+      mobileGroup: '平板端 & 手机端（Android / iPad / iPhone）',
+      checksumLabel: '移动端 SHA-256 校验值',
+      statsLabels: {
+        visits: '官网访问量',
+        downloads: '累计下载量',
+        cardCount: '次下载',
+        privacyHint: '仅匿名累计访问与下载次数，不含 Cookie 或个人信息',
+        loading: '统计同步中…',
+      },
       cards: [
         {
+          statKey: 'win',
           platform: 'Windows 10 / 11',
           arch: 'x64 · NSIS',
           file: 'Sparkseed-0.7.5.exe',
@@ -324,6 +338,7 @@ export const CONTENT = {
           recommended: true,
         },
         {
+          statKey: 'macArm',
           platform: 'macOS Apple Silicon',
           arch: 'arm64 · DMG',
           file: 'Sparkseed-0.7.5-mac-arm64.dmg',
@@ -333,12 +348,35 @@ export const CONTENT = {
           recommended: false,
         },
         {
+          statKey: 'macX64',
           platform: 'macOS Intel',
           arch: 'x64 · DMG',
           file: 'Sparkseed-0.7.5-mac-x64.dmg',
           note: 'Intel Mac 原生构建，同步提供 DMG 与 ZIP。',
           cta: '下载 Intel 版',
           href: LINKS.macX64Installer,
+          recommended: false,
+        },
+      ],
+      mobileCards: [
+        {
+          statKey: 'android',
+          platform: 'Android 手机 & 平板',
+          arch: 'APK · 19.96 MB · v78',
+          file: 'Sparkseed-Mobile-0.7.5-android-debug.apk',
+          note: '完全独立运行，内置 API Key 直连内核（无跨域限制）；平板自动沿用桌面布局，手机采用 5 栏底栏与一键全文翻译入库问答。',
+          cta: '下载 Android / 平板 APK',
+          href: LINKS.androidApk,
+          recommended: true,
+        },
+        {
+          statKey: 'pwa',
+          platform: 'iPad / iPhone / 通用离线版',
+          arch: 'PWA ZIP · 15.62 MB',
+          file: 'Sparkseed-Mobile-0.7.5-PWA.zip',
+          note: '适配 iPadOS / iOS / 任意手机浏览器，解压后本地启动或部署到静态托管即可添加到主屏幕离线使用。',
+          cta: '下载 PWA 离线包',
+          href: LINKS.mobilePwa,
           recommended: false,
         },
       ],
@@ -359,22 +397,22 @@ export const CONTENT = {
           a: '可以。快记、PDF 阅读、双链笔记、LaTeX 编译与 Draw.io 离线画板均 100% 断网运行；内网 AI 只需接入局域网 Ollama / vLLM 即可。',
         },
         {
-          q: '会上传我的论文草稿或实验数据吗？',
-          a: '不会。没有云端账号与遥测统计，数据全部加密存于本机 SQLite；仅在你触发 AI 时将必要上下文发往你指定的模型。',
+          q: '会上传我的论文草稿或统计隐私数据吗？',
+          a: '客户端本身零遥测，论文与密钥全部留在本地数据库；官网仅通过匿名整数计数器统计总访问量与下载次数，不使用 Cookie，也不采集 IP 或设备指纹。',
         },
         {
-          q: '没装 TeX Live 也能用 LaTeX 写作台吗？',
-          a: '可以。有本机 XeLaTeX / Tectonic 时优先原生编译；无 TeX 环境时自动启用内置隔离分页渲染。',
+          q: '手机端和平板端需要连接电脑才能用吗？',
+          a: '不需要。Android APK 可在手机和平板上完全独立运行，填写任意兼容 OpenAI / Anthropic 协议的 API Key 即可进行思辨、全文翻译入库和论文 AI 问答。',
         },
         {
           q: '如何复用已有的 Claude Code / Codex / agy 额度？',
-          a: '在「偏好设置 → Agent 接入」中自动探测本机已安装的 CLI，无需额外填写 API Key 即可直接调用。',
+          a: '桌面端在「偏好设置 → Agent 接入」中自动探测本机已安装的 CLI，无需额外填写 API Key 即可直接调用；移动端仅保留 API Key 直连模式。',
         },
       ],
     },
     footer: {
       tagline: 'Sparkseed 火种 v0.7.5',
-      sub: '100% 本地优先 · Windows & macOS 原生科研工作台',
+      sub: '100% 本地优先 · Windows / macOS / Android 平板与手机全端工作台',
       links: [
         { label: 'GitHub', href: LINKS.repo },
         { label: '最新版本', href: LINKS.latestRelease },
@@ -404,17 +442,17 @@ export const CONTENT = {
       copied: 'Copied',
     },
     hero: {
-      badge: 'v0.7.5 · Native Desktop for Windows & macOS',
+      badge: 'v0.7.5 · Desktop, Tablet & Mobile',
       title: 'A Local-First Multi-Agent Research Workbench',
       lead: 'Capture ideas, read papers bilingually, write in LaTeX, and draw publication vectors—all inside one 100% local workbench.',
       primaryCta: 'Download v0.7.5',
       secondaryCta: 'View on GitHub',
-      platformNote: 'Windows 10/11 & macOS · Works offline · Zero cloud uploads',
+      platformNote: 'Windows / macOS / Android Phone & Pad / iPad PWA · Offline-ready',
       metrics: [
         { value: '18 Sources', label: 'Concurrent paper search' },
         { value: '9 Workspaces', label: 'End-to-end native modules' },
-        { value: '322 Tests', label: 'Automated suite passing' },
-        { value: '100% Local', label: 'Encrypted SQLite storage' },
+        { value: '337 Tests', label: 'Automated suite passing' },
+        { value: '3 Platforms', label: 'Desktop / Pad / Phone' },
       ],
       previews: [
         {
@@ -685,9 +723,20 @@ export const CONTENT = {
     },
     download: {
       title: 'Download Sparkseed v0.7.5',
-      desc: 'Capture, PDF reading, linked notes, and Draw.io work 100% offline. Connect AI whenever you need it.',
+      desc: 'Desktop, tablet, and phone builds support offline reading and local storage. Connect AI whenever you need it.',
+      desktopGroup: 'Desktop (Windows & macOS)',
+      mobileGroup: 'Tablet & Phone (Android / iPad / iPhone)',
+      checksumLabel: 'Mobile SHA-256 checksums',
+      statsLabels: {
+        visits: 'Site Visits',
+        downloads: 'Total Downloads',
+        cardCount: 'downloads',
+        privacyHint: 'Anonymous aggregate counters only — zero cookies or personal data',
+        loading: 'Syncing stats…',
+      },
       cards: [
         {
+          statKey: 'win',
           platform: 'Windows 10 / 11',
           arch: 'x64 · NSIS',
           file: 'Sparkseed-0.7.5.exe',
@@ -697,6 +746,7 @@ export const CONTENT = {
           recommended: true,
         },
         {
+          statKey: 'macArm',
           platform: 'macOS Apple Silicon',
           arch: 'arm64 · DMG',
           file: 'Sparkseed-0.7.5-mac-arm64.dmg',
@@ -706,12 +756,35 @@ export const CONTENT = {
           recommended: false,
         },
         {
+          statKey: 'macX64',
           platform: 'macOS Intel',
           arch: 'x64 · DMG',
           file: 'Sparkseed-0.7.5-mac-x64.dmg',
           note: 'Native x64 build, available as DMG and ZIP.',
           cta: 'Download Intel Mac',
           href: LINKS.macX64Installer,
+          recommended: false,
+        },
+      ],
+      mobileCards: [
+        {
+          statKey: 'android',
+          platform: 'Android Phone & Pad',
+          arch: 'APK · 19.96 MB · v78',
+          file: 'Sparkseed-Mobile-0.7.5-android-debug.apk',
+          note: 'Fully standalone with built-in API-Key LLM engine (no CORS limits). Tablets inherit desktop layout; phones feature a 5-tab bar and full-paper translation Q&A.',
+          cta: 'Download Android / Pad APK',
+          href: LINKS.androidApk,
+          recommended: true,
+        },
+        {
+          statKey: 'pwa',
+          platform: 'iPad / iPhone / Universal PWA',
+          arch: 'PWA ZIP · 15.62 MB',
+          file: 'Sparkseed-Mobile-0.7.5-PWA.zip',
+          note: 'Works on iPadOS, iOS, and mobile browsers. Serve locally or host statically to install to home screen with offline shell caching.',
+          cta: 'Download PWA Package',
+          href: LINKS.mobilePwa,
           recommended: false,
         },
       ],
@@ -732,22 +805,22 @@ export const CONTENT = {
           a: 'Yes. Capture, PDF reading, linked notes, LaTeX, and Draw.io run 100% offline. For intranet AI, point Preferences to Ollama or vLLM.',
         },
         {
-          q: 'Does Sparkseed upload my manuscripts or notes?',
-          a: 'No. There is no cloud account or telemetry. All data stays encrypted in local SQLite and only reaches providers you explicitly invoke.',
+          q: 'Does Sparkseed upload my manuscripts or track users?',
+          a: 'The apps have zero telemetry and store data locally. This website only tracks anonymous aggregate visit and download totals without cookies or personal identifiers.',
         },
         {
-          q: 'Can I use LaTeX Studio without TeX Live installed?',
-          a: 'Yes. Local XeLaTeX / Tectonic is used when available; otherwise an isolated built-in renderer provides live paginated PDF previews.',
+          q: 'Do the Phone and Pad apps require a PC?',
+          a: 'No. The Android APK runs completely standalone with any OpenAI- or Anthropic-compatible API key for Socratic critique, full-paper DB translation, and cited Q&A.',
         },
         {
           q: 'How do I reuse Claude Code, Codex, or agy quotas?',
-          a: 'Open Preferences → Agent Access. Sparkseed auto-detects installed CLIs on your PATH with zero extra API keys.',
+          a: 'On desktop, Preferences → Agent Access auto-detects installed CLIs. On mobile/tablet, only API-Key connections are kept.',
         },
       ],
     },
     footer: {
       tagline: 'Sparkseed v0.7.5',
-      sub: '100% Local-First · Native Desktop for Windows & macOS',
+      sub: '100% Local-First · Windows, macOS, Android Phone & Tablet',
       links: [
         { label: 'GitHub', href: LINKS.repo },
         { label: 'Latest Release', href: LINKS.latestRelease },
