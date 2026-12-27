@@ -14,6 +14,7 @@ export const COUNTER_KEYS = {
   macArm: 'thewnz_sparkseed_dl_mac_arm',
   macX64: 'thewnz_sparkseed_dl_mac_x64',
   android: 'thewnz_sparkseed_dl_android',
+  iosIpa: 'thewnz_sparkseed_dl_ios_ipa',
   pwa: 'thewnz_sparkseed_dl_pwa',
   source: 'thewnz_sparkseed_dl_source',
 };
@@ -46,6 +47,7 @@ function classifyAssetKey(name = '') {
   if (lower.includes('arm64') && (lower.endsWith('.dmg') || lower.endsWith('.zip'))) return 'macArm';
   if (lower.includes('x64') && (lower.endsWith('.dmg') || lower.endsWith('.zip'))) return 'macX64';
   if (lower.endsWith('.apk')) return 'android';
+  if (lower.endsWith('.ipa')) return 'iosIpa';
   if (lower.includes('pwa') && lower.endsWith('.zip')) return 'pwa';
   return '';
 }
@@ -63,7 +65,7 @@ async function fetchGitHubReleaseCounts() {
     const releases = await res.json();
     if (!Array.isArray(releases)) return null;
     let total = 0;
-    const perKey = { win: 0, macArm: 0, macX64: 0, android: 0, pwa: 0 };
+    const perKey = { win: 0, macArm: 0, macX64: 0, android: 0, iosIpa: 0, pwa: 0 };
     for (const rel of releases) {
       const assets = Array.isArray(rel?.assets) ? rel.assets : [];
       for (const asset of assets) {
@@ -89,13 +91,14 @@ export async function loadAndTrackSiteStats() {
     alreadyCounted = false;
   }
 
-  const [visits, siteDownloads, win, macArm, macX64, android, pwa, source, gh] = await Promise.all([
+  const [visits, siteDownloads, win, macArm, macX64, android, iosIpa, pwa, source, gh] = await Promise.all([
     readCounter(COUNTER_KEYS.visits, { hit: !alreadyCounted }),
     readCounter(COUNTER_KEYS.downloads),
     readCounter(COUNTER_KEYS.win),
     readCounter(COUNTER_KEYS.macArm),
     readCounter(COUNTER_KEYS.macX64),
     readCounter(COUNTER_KEYS.android),
+    readCounter(COUNTER_KEYS.iosIpa),
     readCounter(COUNTER_KEYS.pwa),
     readCounter(COUNTER_KEYS.source),
     fetchGitHubReleaseCounts(),
@@ -121,6 +124,7 @@ export async function loadAndTrackSiteStats() {
     macArm: mergeCount(macArm, gh?.perKey?.macArm ?? null),
     macX64: mergeCount(macX64, gh?.perKey?.macX64 ?? null),
     android: mergeCount(android, gh?.perKey?.android ?? null),
+    iosIpa: mergeCount(iosIpa, gh?.perKey?.iosIpa ?? null),
     pwa: mergeCount(pwa, gh?.perKey?.pwa ?? null),
     source: source ?? null,
   };
