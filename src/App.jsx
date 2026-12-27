@@ -342,7 +342,7 @@ export default function App() {
           <a href="#top" className="brand-link">
             <img src="./media/brand-mark.png" alt="Sparkseed" className="brand-mark" />
             <span className="brand-name">{t.brandName}</span>
-            <span className="brand-version tabular">v0.7.7</span>
+            <span className="brand-version tabular">v0.7.8</span>
           </a>
 
           <nav className="header-nav" aria-label="Primary">
@@ -542,7 +542,7 @@ export default function App() {
 
               <div className="workbench-caption">
                 <span>{currentHeroPreview.caption}</span>
-                <span className="caption-meta tabular">Sparkseed v0.7.7</span>
+                <span className="caption-meta tabular">Sparkseed v0.7.8</span>
               </div>
             </div>
           </div>
