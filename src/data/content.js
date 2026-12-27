@@ -43,7 +43,7 @@ export const CONTENT = {
       metrics: [
         { value: '18 源', label: '并发学术检索' },
         { value: '9 大工作舱', label: '全流程原生集成' },
-        { value: '337 项', label: '自动化测试通过' },
+        { value: '338 项', label: '自动化测试通过' },
         { value: '三端同步', label: '电脑 / 平板 / 手机' },
       ],
       previews: [
@@ -362,7 +362,7 @@ export const CONTENT = {
         {
           statKey: 'android',
           platform: 'Android 手机 & 平板',
-          arch: 'APK · 19.96 MB · v78',
+          arch: 'APK · 19.96 MB · v79',
           file: 'Sparkseed-Mobile-0.7.5-android-debug.apk',
           note: '完全独立运行，内置 API Key 直连内核（无跨域限制）；平板自动沿用桌面布局，手机采用 5 栏底栏与一键全文翻译入库问答。',
           cta: '下载 Android / 平板 APK',
@@ -451,7 +451,7 @@ export const CONTENT = {
       metrics: [
         { value: '18 Sources', label: 'Concurrent paper search' },
         { value: '9 Workspaces', label: 'End-to-end native modules' },
-        { value: '337 Tests', label: 'Automated suite passing' },
+        { value: '338 Tests', label: 'Automated suite passing' },
         { value: '3 Platforms', label: 'Desktop / Pad / Phone' },
       ],
       previews: [
@@ -770,7 +770,7 @@ export const CONTENT = {
         {
           statKey: 'android',
           platform: 'Android Phone & Pad',
-          arch: 'APK · 19.96 MB · v78',
+          arch: 'APK · 19.96 MB · v79',
           file: 'Sparkseed-Mobile-0.7.5-android-debug.apk',
           note: 'Fully standalone with built-in API-Key LLM engine (no CORS limits). Tablets inherit desktop layout; phones feature a 5-tab bar and full-paper translation Q&A.',
           cta: 'Download Android / Pad APK',
