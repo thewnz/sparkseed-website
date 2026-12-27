@@ -52,10 +52,10 @@ export const CONTENT = {
     hero: {
       badge: 'v0.8.1 · MIT 开源 · 科研翻译升级 & 三端扫码互通',
       title: '把灵感、文献与写作，收进本机科研工作台',
-      lead: '100% 本地优先的多智能体科研软件。覆盖 Windows、macOS、Android 手机/平板与 iPad PWA，集离线快记、KaTeX 双语精读翻译、LaTeX 写作、双链笔记与三端扫码局域网互通于一体。',
+      lead: '100% 本地优先的多智能体科研软件。覆盖 Windows、macOS（M1–M6 & Intel）、Android 手机/平板、iOS IPA 与通用 PWA，集离线快记、KaTeX 双语精读翻译、LaTeX 写作、双链笔记与三端扫码局域网互通于一体。',
       primaryCta: '下载 v0.8.1',
       secondaryCta: '浏览源码',
-      platformNote: 'Windows / macOS (arm64 & x64) / Android APK / iPad PWA · 断网可用 · 零云端上传',
+      platformNote: 'Windows / macOS (M1–M6 & Intel) / Android APK / iOS IPA / PWA · 断网可用 · 零云端上传',
       metrics: [
         { value: '18 源', label: '并发学术检索' },
         { value: '9 大舱', label: '全流程原生集成' },
@@ -129,7 +129,7 @@ export const CONTENT = {
           id: 'pad',
           label: '平板端',
           sub: '沿用桌面多栏布局',
-          badge: 'Android Pad / iPad PWA',
+          badge: 'Android Pad / iOS IPA & PWA',
           title: '大屏平板不缩水，完整沿用桌面工作流',
           summary: '宽度达到 720px 及以上时自动切换回完整桌面侧栏与双栏主从视图，横屏精读双语 PDF、整理批注或配置模型都与电脑端一致顺手。',
           points: [
@@ -638,7 +638,7 @@ export const CONTENT = {
       ],
     },
     footer: {
-      tagline: 'Sparkseed 火种 v0.8.0',
+      tagline: 'Sparkseed 火种 v0.8.1',
       license: 'MIT 开源协议',
       sub: '100% 本地优先 · Windows / macOS / Android 平板与手机全端工作台',
       links: [
@@ -680,10 +680,10 @@ export const CONTENT = {
     hero: {
       badge: 'v0.8.1 · MIT License · Scientific Translation & QR LAN Sync',
       title: 'Ideas, papers, and writing—kept local on every device',
-      lead: 'A 100% local-first multi-agent research workbench across Windows, macOS, Android Phone/Pad, and iPad PWA. Offline capture, KaTeX bilingual PDF reading, live LaTeX, linked notes, and 1-tap QR LAN sync.',
+      lead: 'A 100% local-first multi-agent research workbench across Windows, macOS (M1–M6 & Intel), Android Phone/Pad, iOS IPA, and Universal PWA. Offline capture, KaTeX bilingual PDF reading, live LaTeX, linked notes, and 1-tap QR LAN sync.',
       primaryCta: 'Download v0.8.1',
       secondaryCta: 'Browse source',
-      platformNote: 'Windows / macOS (arm64 & x64) / Android APK / iPad PWA · Offline-ready',
+      platformNote: 'Windows / macOS (M1–M6 & Intel) / Android APK / iOS IPA / PWA · Offline-ready',
       metrics: [
         { value: '18 Sources', label: 'Concurrent search' },
         { value: '9 Modules', label: 'Native workspaces' },
@@ -757,7 +757,7 @@ export const CONTENT = {
           id: 'pad',
           label: 'Tablet',
           sub: 'Full desktop layout parity',
-          badge: 'Android Pad / iPad PWA',
+          badge: 'Android Pad / iOS IPA & PWA',
           title: 'Full multi-column desktop power on tablet screens',
           summary: 'At 720px and wider, Sparkseed switches directly to the desktop sidebar and master-detail panes—ideal for reading bilingual PDFs and tuning models in landscape.',
           points: [
@@ -774,7 +774,7 @@ export const CONTENT = {
           id: 'desktop',
           label: 'Desktop',
           sub: 'Windows & macOS',
-          badge: 'v0.8.0 all architectures',
+          badge: 'v0.8.1 all architectures',
           title: '37 SQLite tables with 4 local CLI bridges',
           summary: 'Built for deep writing and long projects with 200+ isolated IPC channels, sandboxed LaTeX builds, Studio + Draw.io vector tools, and in-app update notifications.',
           points: [
@@ -933,7 +933,7 @@ export const CONTENT = {
     compare: {
       title: 'Why Sparkseed?',
       desc: 'Replace six fragmented apps with one cohesive local-first workbench across desktop, tablet, and phone.',
-      headers: ['Capability', 'Sparkseed v0.8.0', 'Generic Chat AI', 'Reference Apps', 'Linked Notes'],
+      headers: ['Capability', 'Sparkseed v0.8.1', 'Generic Chat AI', 'Reference Apps', 'Linked Notes'],
       rows: [
         {
           stage: 'Native Multi-Device',
