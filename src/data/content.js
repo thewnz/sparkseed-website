@@ -50,16 +50,16 @@ export const CONTENT = {
       altZip: '下载 ZIP 版',
     },
     hero: {
-      badge: 'v0.10.1 · Open Core (AGPL-3.0) · 界面改版 & 局域网同步',
+      badge: 'v0.10.1 · Open Core (AGPL-3.0) · 邮箱账户、云端互联 & 安全加固',
       title: '把灵感、文献与写作，收进本机科研工作台',
-      lead: '100% 本地优先的多智能体科研软件。覆盖 Windows、macOS（M1–M6 & Intel）、Android 手机/平板、iOS IPA 与通用 PWA，集离线快记、KaTeX 双语精读翻译、LaTeX 写作、双链笔记与三端局域网同步于一体。',
+      lead: '100% 本地优先的多智能体科研软件。覆盖 Windows、macOS（M1–M6 & Intel）、Android 手机/平板、iOS IPA 与通用 PWA，集离线快记、KaTeX 双语精读翻译、LaTeX 写作、双链笔记、本机研究统计、端到端加密云端互联（云端零落盘）与局域网同步于一体。',
       primaryCta: '下载 v0.10.1',
       secondaryCta: '浏览源码',
-      platformNote: 'Windows / macOS (M1–M6 & Intel) / Android APK / iOS IPA / PWA · 断网可用 · 零云端上传',
+      platformNote: 'Windows / macOS (M1–M6 & Intel) / Android APK / iOS IPA / PWA · 断网可用 · 云端零落盘',
       metrics: [
         { value: '18 源', label: '并发学术检索' },
         { value: '9 大舱', label: '全流程原生集成' },
-        { value: '425 项', label: '自动化测试通过' },
+        { value: '470 项', label: '自动化测试通过' },
         { value: '37 表', label: '本地 SQLite 持久化' },
       ],
       previews: [
@@ -439,6 +439,19 @@ export const CONTENT = {
         {
           version: 'v0.10.1',
           date: '2026-12-28',
+          tag: '账户 · 云端互联 · 安全加固',
+          summary: '上线邮箱账户与端到端加密云端互联（服务器零文献落盘）、重做账户页与纯本机研究统计、全栈安全加固，并修复 PDF 分段、科学翻译与移动端适配细节。',
+          items: [
+            '邮箱账户与本地研究统计：6 格验证码登录/注册、设备管理、纯本机计算的翻译篇数/页数/字数与近 30 天柱状图（永不上传）',
+            '端到端加密云端互联：同账户跨网络同步灵感、笔记、文献条目、译文与批注；服务器仅内存转发密文，零文献落盘',
+            '全栈安全加固：更换 API 地址自动清除旧密钥、备份白名单与 50 MB 上限、审批卡片展开完整参数、局域网防重定向与深链接展示目标地址、DNS 重绑定 SSRF 拦截与 Electron 默认权限收紧',
+            'PDF 分段与翻译修复：修复窄栏双栏跨栏误并、上标基线偏移、双行居中标题误拆、[[F0]] 占位符还原与二分后缺失重试',
+            '桌面与移动端体验打磨：修复思辨侧栏与科研制图布局细节；手机端 Toast 自动避让底栏、笔记格式栏单行滚动、隐藏移动端桌面专用入口，更新服务器签名直达',
+          ],
+        },
+        {
+          version: 'v0.9.0',
+          date: '2026-12-28',
           tag: 'Open Core 与改版',
           summary: '改用 Open Core 许可，改进文献分段与翻译，重新设计主要界面，并上线局域网发现配对与实时更新推送。',
           items: [
@@ -446,7 +459,7 @@ export const CONTENT = {
             'PDF 分段更稳定，学术翻译会修复丢失的占位符并自动重试异常段落',
             '重新设计设置、模型接入、自动化规则、指南、任务看板与阅读器，页面切换更顺滑',
             'Agent 面板改用面向研究者的易懂说明，安农 Token鲨接入流程简化',
-            'Android 端可发现附近电脑，核对确认码即可配对同步；云端同步 Pro 暂为占位入口',
+            'Android 端可发现附近电脑，核对确认码即可配对同步',
             '新增实时更新推送，并移除工作区隐私锁',
           ],
         },
@@ -692,16 +705,16 @@ export const CONTENT = {
       altZip: 'Download ZIP',
     },
     hero: {
-      badge: 'v0.10.1 · Open Core (AGPL-3.0) · Redesigned UI & LAN Sync',
+      badge: 'v0.10.1 · Open Core (AGPL-3.0) · Email Accounts, E2EE Relay & Security Hardening',
       title: 'Ideas, papers, and writing—kept local on every device',
-      lead: 'A 100% local-first multi-agent research workbench across Windows, macOS (M1–M6 & Intel), Android Phone/Pad, iOS IPA, and Universal PWA. Offline capture, KaTeX bilingual PDF reading, live LaTeX, linked notes, and LAN sync across devices.',
+      lead: 'A 100% local-first multi-agent research workbench across Windows, macOS (M1–M6 & Intel), Android Phone/Pad, iOS IPA, and Universal PWA. Offline capture, KaTeX bilingual PDF reading, live LaTeX, linked notes, on-device research statistics, E2EE zero-storage cloud relay, and LAN sync.',
       primaryCta: 'Download v0.10.1',
       secondaryCta: 'Browse source',
-      platformNote: 'Windows / macOS (M1–M6 & Intel) / Android APK / iOS IPA / PWA · Offline-ready',
+      platformNote: 'Windows / macOS (M1–M6 & Intel) / Android APK / iOS IPA / PWA · Offline-ready · Zero cloud storage',
       metrics: [
         { value: '18 Sources', label: 'Concurrent search' },
         { value: '9 Modules', label: 'Native workspaces' },
-        { value: '425 Tests', label: 'Automated suite passing' },
+        { value: '470 Tests', label: 'Automated suite passing' },
         { value: '37 Tables', label: 'Local SQLite store' },
       ],
       previews: [
@@ -1081,6 +1094,19 @@ export const CONTENT = {
         {
           version: 'v0.10.1',
           date: '2026-12-28',
+          tag: 'Accounts · E2EE Relay · Security',
+          summary: 'Email OTP accounts, E2EE zero-storage cloud relay, on-device research overview, full-stack security hardening, PDF/translation fixes, and mobile UX polish.',
+          items: [
+            'Email accounts & on-device research overview: 6-box OTP sign-in, device management, and local-only translated papers/pages/chars & 30-day activity charts',
+            'E2EE cloud relay: cross-network sync for ideas, notes, paper entries, translations, and annotations; server forwards ciphertext in memory only with zero paper storage',
+            'Full-stack security hardening: endpoint-change key wipe on desktop & mobile, unified backup allowlist + 50 MB cap, expandable approval cards, LAN redirect/token guards & deep-link target display, DNS-rebinding SSRF checks, and strict Electron permissions',
+            'PDF segmentation & translation fixes: narrow-gutter 2-column order, superscript baseline handling, centered 2-line titles, [[F0]] placeholder restore, and post-bisection retries',
+            'Desktop & mobile UX polish: fixed Discussion/Diagramming overlaps, mobile toast dock clearance, single-row Notes toolbar, and signed direct update delivery',
+          ],
+        },
+        {
+          version: 'v0.9.0',
+          date: '2026-12-28',
           tag: 'Open Core & Redesign',
           summary: 'Open Core licensing, better PDF segmentation and translation, a redesigned interface, LAN discovery pairing, and real-time update push.',
           items: [
@@ -1088,7 +1114,7 @@ export const CONTENT = {
             'More stable PDF segmentation; translation repairs missing placeholders and retries failed segments',
             'Redesigned settings, model access, automation rules, guide, task board, and reader, with smoother page switching',
             'Researcher-friendly Agent panel and simpler AAU Token鲨 setup',
-            'Android discovers nearby computers and devices pair by confirming a code; Cloud Sync Pro is a placeholder for now',
+            'Android discovers nearby computers and devices pair by confirming a code',
             'Real-time update push added, and the workspace privacy lock removed',
           ],
         },
