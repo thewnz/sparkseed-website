@@ -50,7 +50,7 @@ export const CONTENT = {
       altZip: '下载 ZIP 版',
     },
     hero: {
-      badge: 'v0.8.1 · MIT 开源 · 科研翻译升级 & 三端扫码互通',
+      badge: 'v0.8.1 · Open Core (AGPL-3.0) · 科研翻译升级 & 三端扫码互通',
       title: '把灵感、文献与写作，收进本机科研工作台',
       lead: '100% 本地优先的多智能体科研软件。覆盖 Windows、macOS（M1–M6 & Intel）、Android 手机/平板、iOS IPA 与通用 PWA，集离线快记、KaTeX 双语精读翻译、LaTeX 写作、双链笔记与三端扫码局域网互通于一体。',
       primaryCta: '下载 v0.8.1',
@@ -399,7 +399,7 @@ export const CONTENT = {
           highlights: [
             '桌面端 SQLite 事务存储；手机/平板端 IndexedDB 独立离线库',
             '347 项自动化单元与安全回归测试通过',
-            '开源 MIT 协议，客户端零遥测，全部源码可公开审计',
+            'Open Core（AGPL-3.0 / 商业双许可），客户端零遥测，核心源码公开可审计',
           ],
         },
       ],
@@ -408,7 +408,7 @@ export const CONTENT = {
         '写操作强制人工审批，严格限制在当前工作区内',
         '内置 SSRF 防护与学术浏览器导航拦截',
         'LaTeX 隔离编译，阻断 \\input 越界读取本机文件',
-        '347 项自动化测试通过，MIT 开源零遥测',
+        '355 项自动化测试通过，Open Core 开源零遥测',
       ],
     },
     ecosystem: {
@@ -639,7 +639,7 @@ export const CONTENT = {
     },
     footer: {
       tagline: 'Sparkseed 火种 v0.8.1',
-      license: 'MIT 开源协议',
+      license: 'Open Core (AGPL-3.0 / 商业许可)',
       sub: '100% 本地优先 · Windows / macOS / Android 平板与手机全端工作台',
       links: [
         { label: 'GitHub', href: LINKS.repo },
@@ -678,7 +678,7 @@ export const CONTENT = {
       altZip: 'Download ZIP',
     },
     hero: {
-      badge: 'v0.8.1 · MIT License · Scientific Translation & QR LAN Sync',
+      badge: 'v0.8.1 · Open Core (AGPL-3.0) · Scientific Translation & QR LAN Sync',
       title: 'Ideas, papers, and writing—kept local on every device',
       lead: 'A 100% local-first multi-agent research workbench across Windows, macOS (M1–M6 & Intel), Android Phone/Pad, iOS IPA, and Universal PWA. Offline capture, KaTeX bilingual PDF reading, live LaTeX, linked notes, and 1-tap QR LAN sync.',
       primaryCta: 'Download v0.8.1',
@@ -1027,7 +1027,7 @@ export const CONTENT = {
           highlights: [
             'SQLite on desktop; isolated offline IndexedDB on phone & tablet',
             '347 automated unit and security regression tests passing',
-            'MIT licensed with zero client telemetry and fully auditable source',
+            'Open Core (AGPL-3.0 / Commercial) with zero client telemetry and auditable core source',
           ],
         },
       ],
@@ -1036,7 +1036,7 @@ export const CONTENT = {
         'Mandatory human approval for all workspace file writes',
         'Built-in SSRF protection and academic browser navigation guard',
         'Isolated LaTeX builds blocking out-of-directory \\input reads',
-        '347 automated tests passing · MIT open source & zero telemetry',
+        '355 automated tests passing · Open Core & zero telemetry',
       ],
     },
     ecosystem: {
@@ -1267,7 +1267,7 @@ export const CONTENT = {
     },
     footer: {
       tagline: 'Sparkseed v0.8.1',
-      license: 'MIT License',
+      license: 'Open Core (AGPL-3.0 / Commercial)',
       sub: '100% Local-First · Windows, macOS, Android Phone & Tablet',
       links: [
         { label: 'GitHub', href: LINKS.repo },
