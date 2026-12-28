@@ -1,5 +1,5 @@
 export const LINKS = {
-  source: 'https://github.com/thewnz/sparkseed/archive/refs/tags/v0.10.3.zip',
+  source: 'https://github.com/thewnz/sparkseed/archive/refs/tags/v0.10.4.zip',
   repo: 'https://github.com/thewnz/sparkseed',
   readmeEn: 'https://github.com/thewnz/sparkseed/blob/main/README.en.md',
   contributing: 'https://github.com/thewnz/sparkseed/blob/main/CONTRIBUTING.md',
@@ -7,18 +7,18 @@ export const LINKS = {
   license: 'https://github.com/thewnz/sparkseed/blob/main/LICENSE',
   latestRelease: 'https://github.com/thewnz/sparkseed/releases/latest',
   allReleases: 'https://github.com/thewnz/sparkseed/releases',
-  winInstaller: 'https://47.111.94.122/sparkseed/releases/0.10.3/Sparkseed-0.10.3.exe',
-  macArmInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.3/Sparkseed-0.10.3-mac-arm64.dmg',
-  macArmZip: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.3/Sparkseed-0.10.3-mac-arm64.zip',
-  macX64Installer: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.3/Sparkseed-0.10.3-mac-x64.dmg',
-  macX64Zip: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.3/Sparkseed-0.10.3-mac-x64.zip',
-  androidApk: 'https://47.111.94.122/sparkseed/releases/0.10.3/Sparkseed-Mobile-0.10.3-android-debug.apk',
-  iosIpa: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.3/Sparkseed-Mobile-0.10.3-ios-unsigned.ipa',
-  mobilePwa: 'https://47.111.94.122/sparkseed/releases/0.10.3/Sparkseed-Mobile-0.10.3-PWA.zip',
-  winChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.3/SHA256SUMS-win.txt',
-  macChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.3/SHA256SUMS-mac.txt',
-  iosChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.3/SHA256SUMS-ios.txt',
-  mobileChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.3/SHA256SUMS-mobile.txt',
+  winInstaller: 'https://47.111.94.122/sparkseed/releases/0.10.4/Sparkseed-0.10.4.exe',
+  macArmInstaller: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.4/Sparkseed-0.10.4-mac-arm64.dmg',
+  macArmZip: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.4/Sparkseed-0.10.4-mac-arm64.zip',
+  macX64Installer: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.4/Sparkseed-0.10.4-mac-x64.dmg',
+  macX64Zip: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.4/Sparkseed-0.10.4-mac-x64.zip',
+  androidApk: 'https://47.111.94.122/sparkseed/releases/0.10.4/Sparkseed-Mobile-0.10.4-android-debug.apk',
+  iosIpa: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.4/Sparkseed-Mobile-0.10.4-ios-unsigned.ipa',
+  mobilePwa: 'https://47.111.94.122/sparkseed/releases/0.10.4/Sparkseed-Mobile-0.10.4-PWA.zip',
+  winChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.4/SHA256SUMS-win.txt',
+  macChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.4/SHA256SUMS-mac.txt',
+  iosChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.4/SHA256SUMS-ios.txt',
+  mobileChecksums: 'https://github.com/thewnz/sparkseed/releases/download/v0.10.4/SHA256SUMS-mobile.txt',
 };
 
 export const CONTENT = {
@@ -34,7 +34,7 @@ export const CONTENT = {
       { id: 'download', label: '下载' },
     ],
     actions: {
-      downloadShort: '下载 v0.10.3',
+      downloadShort: '下载 v0.10.4',
       github: 'GitHub',
       toggleLang: 'EN',
       lightMode: '切换至浅色主题',
@@ -50,17 +50,17 @@ export const CONTENT = {
       altZip: '下载 ZIP 版',
     },
     hero: {
-      badge: 'v0.10.3 · Open Core (AGPL-3.0) · 邮箱账户、云端互联 & 安全加固',
+      badge: 'v0.10.4 · 本地优先科研工作台 · 极速低成本学术精翻 & 跨端加密同步',
       title: '把灵感、文献与写作，收进本机科研工作台',
-      lead: '100% 本地优先的多智能体科研软件。覆盖 Windows、macOS（M1–M6 & Intel）、Android 手机/平板、iOS IPA 与通用 PWA，集离线快记、KaTeX 双语精读翻译、LaTeX 写作、双链笔记、本机研究统计、端到端加密云端互联（云端零落盘）与局域网同步于一体。',
-      primaryCta: '下载 v0.10.3',
+      lead: '100% 本地优先的智能科研工作台。覆盖 Windows、macOS、Android 手机/平板与 iOS/iPad，集离线灵感快记、双语文献精读与低成本学术翻译、论文写作、双链笔记、本机研究统计及端到端加密跨端同步于一体，云端零文献存储。',
+      primaryCta: '下载 v0.10.4',
       secondaryCta: '浏览源码',
-      platformNote: 'Windows / macOS (M1–M6 & Intel) / Android APK / iOS IPA / PWA · 断网可用 · 云端零落盘',
+      platformNote: 'Windows / macOS / Android / iOS / 通用离线版 · 断网可用 · 云端零文献存储',
       metrics: [
-        { value: '18 源', label: '并发学术检索' },
-        { value: '9 大舱', label: '全流程原生集成' },
-        { value: '473 项', label: '自动化测试通过' },
-        { value: '37 表', label: '本地 SQLite 持久化' },
+        { value: '18 源', label: '学术文献并发检索' },
+        { value: '9 大舱', label: '全流程科研工作台' },
+        { value: '475 项', label: '质量与安全核验通过' },
+        { value: '100%', label: '数据本地私有留存' },
       ],
       previews: [
         {
@@ -109,7 +109,7 @@ export const CONTENT = {
           id: 'phone',
           label: '手机端',
           sub: '18:9 原生 5 栏',
-          badge: 'Android APK · build 90',
+          badge: 'Android APK · build 91',
           title: '为单手碎片研读重塑的移动工作台',
           summary: '完全独立运行，仅保留简洁 API Key 直连内核（免跨域限制）。v0.7.8 消除 IndexedDB 冗余深拷贝并减半大 PDF 峰值内存，配合空闲路由预加载与 React.memo 隔离，切换与阅读更跟手。',
           points: [
@@ -146,7 +146,7 @@ export const CONTENT = {
           id: 'desktop',
           label: '桌面端',
           sub: 'Windows & macOS',
-          badge: 'v0.10.3 全架构同步',
+          badge: 'v0.10.4 全架构同步',
           title: '37 张 SQLite 表与四大 CLI 算力中枢',
           summary: '面向深度写作与长周期课题，提供 200+ 隔离 IPC 通道、LaTeX 隔离编译、Studio + Draw.io 双引擎矢量制图及应用内一键更新推送。',
           points: [
@@ -170,7 +170,7 @@ export const CONTENT = {
           icon: 'bot',
           title: '三栏 Agent 工作台',
           sub: '分支回退 · 写操作审批',
-          tag: 'v0.10.3 升级',
+          tag: 'v0.10.4 升级',
           image: './media/ss_v072_agent.png',
           summary: '在本地沙箱内协同完成调研与整理，支持全新主从式 Agent 接入配置、独立分支与瞬时截停。',
           points: [
@@ -185,7 +185,7 @@ export const CONTENT = {
           icon: 'book-open',
           title: '18 源检索 × 全文翻译问答',
           sub: '跳参考文献 · 译文入库问答',
-          tag: 'v0.10.3 升级',
+          tag: 'v0.10.4 升级',
           image: './media/ss_pdf_desk.png',
           summary: '免配置聚合 18 个开放学术源；一键翻译整篇论文持久化入库，并按页码精确检索注入 AI 问答。',
           points: [
@@ -290,7 +290,7 @@ export const CONTENT = {
           icon: 'cpu',
           title: 'Agent 接入与科研技能',
           sub: '4 CLI · 校园网 · 8 套模板',
-          tag: 'v0.10.3 改版',
+          tag: 'v0.10.4 改版',
           image: './media/ss_v076_providers.png',
           summary: '全新四分组接入目录：本机 CLI、校园网接入、主流大模型与自定义本地服务，不绑定任何单一厂商。',
           points: [
@@ -305,7 +305,7 @@ export const CONTENT = {
     compare: {
       title: '为什么选择 Sparkseed？',
       desc: '用一个本地原生、三端贯通的工作台，替代六七个彼此割裂的科研工具。',
-      headers: ['核心能力', 'Sparkseed v0.10.3', '通用对话 AI', '传统文献软件', '双链笔记'],
+      headers: ['核心能力', 'Sparkseed v0.10.4', '通用对话 AI', '传统文献软件', '双链笔记'],
       rows: [
         {
           stage: '全端原生体验',
@@ -437,9 +437,21 @@ export const CONTENT = {
       releasesLink: '查看全部 Release',
       entries: [
         {
+          version: 'v0.10.4',
+          date: '2026-12-29',
+          tag: '低成本极速翻译 · 手机端精调 · 三端提速',
+          summary: '大幅降低长文翻译算力成本与等待耗时，全面强化复杂公式与弱网环境下的翻译稳定性；独立打磨手机端文献阅读与翻译界面（不影响平板与电脑端布局），并全面提升三端读写与跨端同步流畅度。',
+          items: [
+            '大幅降本与极速翻译：内置 120 余项学术小节与定理证明零成本直译词典，自动复用跨页、跨文献的历史译文记忆，智能跳过公式、代码块、作者列表、统计指标与版权页脚，显著节省算力开销',
+            '图表免译直裁与高可用保障：论文插图与表格直接高清裁剪原位呈现并保留中文图注，强化弱网、高频限流与复杂公式场景下的自动恢复能力，大幅降低翻译中断概率',
+            '手机端专属阅读与翻译适配：针对手机竖屏优化双语分屏比例、单行滑动工具栏、底部翻译范围面板、字号实时调节与宽公式横向滑动，同时完整保持平板端与桌面端的宽屏体验',
+            '三端流畅度与同步提速：全面优化桌面端、平板端与手机端的本地数据读取与跨端同步效率，批量同步文献、译文、笔记与批注更迅速平稳',
+          ],
+        },
+        {
           version: 'v0.10.3',
           date: '2026-12-29',
-          tag: '图表免译直裁 · 全文并发 · 移动适配',
+          tag: '图表免译直裁 · 全文提速 · 移动适配',
           summary: '插图与表格不再浪费 Token 翻译，自动穿透矢量图标签与单元格裁剪高清原图入位；全文翻译入库升级 3 并发并复用逐块缓存，同步优化移动端图表灯箱、宽公式滑动与同步页底栏避让。',
           items: [
             '插图与表格免翻译直裁：穿透矢量图坐标轴/图例/架构框与表格单元格，1.5× 渲染并自动裁掉白边，吸收图内文字零 Token 消耗，同时保留图注/表注中文翻译并在放大灯箱优先显示中文题注',
@@ -538,8 +550,8 @@ export const CONTENT = {
       ],
     },
     download: {
-      title: '下载 Sparkseed v0.10.3',
-      desc: '全平台已同步升级至 v0.10.3：Windows、Android APK（build 90）与通用 PWA 采用国内服务器高速直链下载（免加速、更便捷），macOS 与 iOS IPA 及全量历史版本同步保留在 GitHub Releases。',
+      title: '下载 Sparkseed v0.10.4',
+      desc: '全平台已同步升级至 v0.10.4：Windows、Android APK（build 91）与通用 PWA 采用国内服务器高速直链下载（免加速、更便捷），macOS 与 iOS IPA 及全量历史版本同步保留在 GitHub Releases。',
       desktopGroup: '桌面端（Windows & macOS）',
       mobileGroup: '平板端 & 手机端（Android / iPhone / iPad）',
       checksumLabel: '校验与源码',
@@ -558,7 +570,7 @@ export const CONTENT = {
           osKey: 'win',
           platform: 'Windows 10 / 11',
           arch: 'x64 · NSIS · 163.3 MB',
-          file: 'Sparkseed-0.10.3.exe',
+          file: 'Sparkseed-0.10.4.exe',
           sha256: '63b549a3bd6e6cfd6b0e4e416c9e6fb93523675e882e0d81ec955a58a5e85678',
           note: '支持保留数据覆盖升级、局域网三端同步与实时更新推送。',
           cta: '下载 Windows 版',
@@ -570,7 +582,7 @@ export const CONTENT = {
           osKey: 'mac-arm',
           platform: 'macOS Apple Silicon (M1–M6)',
           arch: 'arm64 · DMG · 166.0 MB',
-          file: 'Sparkseed-0.10.3-mac-arm64.dmg',
+          file: 'Sparkseed-0.10.4-mac-arm64.dmg',
           altHref: LINKS.macArmZip,
           altSize: '176.5 MB',
           sha256: '9ffc57a0948e23f333a99afb281e1be306f3de757070eab5eb9b6ae8b0ba4084',
@@ -584,7 +596,7 @@ export const CONTENT = {
           osKey: 'mac-x64',
           platform: 'macOS Intel',
           arch: 'x64 · DMG · 169.3 MB',
-          file: 'Sparkseed-0.10.3-mac-x64.dmg',
+          file: 'Sparkseed-0.10.4-mac-x64.dmg',
           altHref: LINKS.macX64Zip,
           altSize: '181.1 MB',
           sha256: 'fd2857748c48980f813b6f7091736a4337082860db7317e21741e2028912e07c',
@@ -599,8 +611,8 @@ export const CONTENT = {
           statKey: 'android',
           osKey: 'android',
           platform: 'Android 手机 & 平板',
-          arch: 'APK · build 90 · 20.0 MB',
-          file: 'Sparkseed-Mobile-0.10.3-android-debug.apk',
+          arch: 'APK · build 91 · 20.0 MB',
+          file: 'Sparkseed-Mobile-0.10.4-android-debug.apk',
           sha256: 'a0b6272635995be58fbf03ec3f498b7779c18bfcfaefbcffce2c7ef96f66f924',
           note: '独立运行，支持全比例阅读、KaTeX 公式排版、实时更新推送与附近电脑发现同步（免重译）。',
           cta: '下载 Android / 平板 APK',
@@ -612,7 +624,7 @@ export const CONTENT = {
           osKey: 'ios',
           platform: 'iPhone / iPad 原生包',
           arch: 'IPA (未签名) · 16.4 MB',
-          file: 'Sparkseed-Mobile-0.10.3-ios-unsigned.ipa',
+          file: 'Sparkseed-Mobile-0.10.4-ios-unsigned.ipa',
           sha256: 'b9cfd1dc8f174f40b5673bf7e0d10d82852fe01ca2a2d04c0df69069e73bb44d',
           note: 'Capacitor 原生 iOS 包，内置局域网互通与扫码权限，可用 Sideloadly / AltStore / TrollStore 自签安装。',
           cta: '下载 iOS IPA',
@@ -624,7 +636,7 @@ export const CONTENT = {
           osKey: 'ios',
           platform: 'iPad / iPhone 通用离线版',
           arch: 'PWA ZIP · 15.6 MB',
-          file: 'Sparkseed-Mobile-0.10.3-PWA.zip',
+          file: 'Sparkseed-Mobile-0.10.4-PWA.zip',
           sha256: '2bdcf486b8bef6653c0db948814f728d6673fc067a7f9229f431d6c984fabcdf',
           note: '免签名，Safari 添加到主屏即可全屏离线运行，支持局域网同步与手机↔平板直传同步包。',
           cta: '下载 PWA 离线包',
@@ -633,7 +645,7 @@ export const CONTENT = {
         },
       ],
       verifyLinks: [
-        { label: 'v0.10.3 源码 ZIP', href: LINKS.source, statKey: 'source' },
+        { label: 'v0.10.4 源码 ZIP', href: LINKS.source, statKey: 'source' },
         { label: 'Windows 校验', href: LINKS.winChecksums },
         { label: 'macOS 校验', href: LINKS.macChecksums },
         { label: 'iOS 校验', href: LINKS.iosChecksums },
@@ -646,7 +658,7 @@ export const CONTENT = {
         },
         {
           title: 'iPhone / iPad 安装未签名 IPA（Sideloadly / AltStore）',
-          note: '电脑安装 Sideloadly（Win/Mac 均可），数据线连接 iPhone/iPad，拖入 Sparkseed-Mobile-0.10.3-ios-unsigned.ipa 并用个人 Apple ID 签名安装；随后在「设置 → 通用 → VPN 与设备管理」信任证书即可（免费 ID 每 7 天续签一次，TrollStore 设备可永久安装）。',
+          note: '电脑安装 Sideloadly（Win/Mac 均可），数据线连接 iPhone/iPad，拖入 Sparkseed-Mobile-0.10.4-ios-unsigned.ipa 并用个人 Apple ID 签名安装；随后在「设置 → 通用 → VPN 与设备管理」信任证书即可（免费 ID 每 7 天续签一次，TrollStore 设备可永久安装）。',
         },
         {
           title: 'iPad / iPhone / 通用 PWA 离线包启动',
@@ -687,7 +699,7 @@ export const CONTENT = {
       ],
     },
     footer: {
-      tagline: 'Sparkseed 火种 v0.10.3',
+      tagline: 'Sparkseed 火种 v0.10.4',
       license: 'Open Core (AGPL-3.0 / 商业许可)',
       sub: '100% 本地优先 · Windows / macOS / Android 平板与手机全端工作台',
       links: [
@@ -711,7 +723,7 @@ export const CONTENT = {
       { id: 'download', label: 'Download' },
     ],
     actions: {
-      downloadShort: 'Download v0.10.3',
+      downloadShort: 'Download v0.10.4',
       github: 'GitHub',
       toggleLang: '中文',
       lightMode: 'Switch to light theme',
@@ -727,16 +739,16 @@ export const CONTENT = {
       altZip: 'Download ZIP',
     },
     hero: {
-      badge: 'v0.10.3 · Open Core (AGPL-3.0) · Email Accounts, E2EE Relay & Security Hardening',
+      badge: 'v0.10.4 · Open Core (AGPL-3.0) · Email Accounts, E2EE Relay & Security Hardening',
       title: 'Ideas, papers, and writing—kept local on every device',
       lead: 'A 100% local-first multi-agent research workbench across Windows, macOS (M1–M6 & Intel), Android Phone/Pad, iOS IPA, and Universal PWA. Offline capture, KaTeX bilingual PDF reading, live LaTeX, linked notes, on-device research statistics, E2EE zero-storage cloud relay, and LAN sync.',
-      primaryCta: 'Download v0.10.3',
+      primaryCta: 'Download v0.10.4',
       secondaryCta: 'Browse source',
       platformNote: 'Windows / macOS (M1–M6 & Intel) / Android APK / iOS IPA / PWA · Offline-ready · Zero cloud storage',
       metrics: [
         { value: '18 Sources', label: 'Concurrent search' },
         { value: '9 Modules', label: 'Native workspaces' },
-        { value: '473 Tests', label: 'Automated suite passing' },
+        { value: '475 Tests', label: 'Automated suite passing' },
         { value: '37 Tables', label: 'Local SQLite store' },
       ],
       previews: [
@@ -786,7 +798,7 @@ export const CONTENT = {
           id: 'phone',
           label: 'Phone',
           sub: '18:9 native 5-tab bar',
-          badge: 'Android APK · build 90',
+          badge: 'Android APK · build 91',
           title: 'Rebuilt for focused one-handed mobile reading',
           summary: 'Runs completely standalone with a built-in API-Key engine (no CORS limits). v0.7.8 eliminates redundant IndexedDB cloning, halves PDF peak RAM, and pairs idle route pre-warming with React.memo isolation.',
           points: [
@@ -823,7 +835,7 @@ export const CONTENT = {
           id: 'desktop',
           label: 'Desktop',
           sub: 'Windows & macOS',
-          badge: 'v0.10.3 all architectures',
+          badge: 'v0.10.4 all architectures',
           title: '37 SQLite tables with 4 local CLI bridges',
           summary: 'Built for deep writing and long projects with 200+ isolated IPC channels, sandboxed LaTeX builds, Studio + Draw.io vector tools, and in-app update notifications.',
           points: [
@@ -847,7 +859,7 @@ export const CONTENT = {
           icon: 'bot',
           title: '3-Column Agent Workbench',
           sub: 'Branch & Rewind · Approvals',
-          tag: 'v0.10.3',
+          tag: 'v0.10.4',
           image: './media/ss_v072_agent.png',
           summary: 'Collaborate with guarded local agents featuring redesigned provider access, branching, and instant interrupt.',
           points: [
@@ -862,7 +874,7 @@ export const CONTENT = {
           icon: 'book-open',
           title: '18-Source & Full-Paper Q&A',
           sub: 'Ref-Skipping · DB Q&A',
-          tag: 'v0.10.3',
+          tag: 'v0.10.4',
           image: './media/ss_pdf_desk.png',
           summary: 'Search 18 open sources, translate full papers into your local DB in one click, and ask page-cited questions.',
           points: [
@@ -967,7 +979,7 @@ export const CONTENT = {
           icon: 'cpu',
           title: 'Agent Access & Skills',
           sub: '4 CLIs · Campus · 8 Templates',
-          tag: 'v0.10.3',
+          tag: 'v0.10.4',
           image: './media/ss_v076_providers.png',
           summary: 'Four-group directory covering local CLIs, campus networks, mainstream APIs, and custom self-hosted servers.',
           points: [
@@ -982,7 +994,7 @@ export const CONTENT = {
     compare: {
       title: 'Why Sparkseed?',
       desc: 'Replace six fragmented apps with one cohesive local-first workbench across desktop, tablet, and phone.',
-      headers: ['Capability', 'Sparkseed v0.10.3', 'Generic Chat AI', 'Reference Apps', 'Linked Notes'],
+      headers: ['Capability', 'Sparkseed v0.10.4', 'Generic Chat AI', 'Reference Apps', 'Linked Notes'],
       rows: [
         {
           stage: 'Native Multi-Device',
@@ -1114,6 +1126,18 @@ export const CONTENT = {
       releasesLink: 'All releases',
       entries: [
         {
+          version: 'v0.10.4',
+          date: '2026-12-29',
+          tag: 'Lower-Cost Translation · Phone Polish · Faster Sync',
+          summary: 'Significantly cuts academic translation cost and wait time while strengthening recovery under rate limits and complex formulas; delivers a dedicated phone reading & translation layout (leaving tablet and desktop untouched) and faster cross-device sync.',
+          items: [
+            'Faster, lower-cost academic translation: 120+ instant zero-cost section & theorem translations, automatic cross-page and cross-paper translation memory reuse, and smart skipping of equations, code, author blocks, statistics, and copyright notices',
+            'Direct figure cropping & reliable recovery: figures and tables are cropped inline without wasting quota while keeping captions cleanly translated; resilient recovery prevents mid-paper interruptions',
+            'Dedicated phone reading & translation UI: tailored vertical split ratios, scrollable toolbars, bottom-sheet translation options, live font scaling, and horizontal math scrolling for phones while preserving desktop-grade tablet layouts',
+            'Snappier performance across all devices: accelerated local library access and atomic cross-device sync for papers, translations, notes, and annotations',
+          ],
+        },
+        {
           version: 'v0.10.3',
           date: '2026-12-29',
           tag: 'Direct Figure Cropping · 3× Full-Paper · Mobile Polish',
@@ -1215,8 +1239,8 @@ export const CONTENT = {
       ],
     },
     download: {
-      title: 'Download Sparkseed v0.10.3',
-      desc: 'All platforms are live on v0.10.3: Windows, Android APK (build 90), and Universal PWA download directly from our high-speed server, with macOS, iOS IPA, and full archive mirrors on GitHub Releases.',
+      title: 'Download Sparkseed v0.10.4',
+      desc: 'All platforms are live on v0.10.4: Windows, Android APK (build 91), and Universal PWA download directly from our high-speed server, with macOS, iOS IPA, and full archive mirrors on GitHub Releases.',
       desktopGroup: 'Desktop (Windows & macOS)',
       mobileGroup: 'Tablet & Phone (Android / iPhone / iPad)',
       checksumLabel: 'Checksums & source',
@@ -1235,7 +1259,7 @@ export const CONTENT = {
           osKey: 'win',
           platform: 'Windows 10 / 11',
           arch: 'x64 · NSIS · 163.3 MB',
-          file: 'Sparkseed-0.10.3.exe',
+          file: 'Sparkseed-0.10.4.exe',
           sha256: '63b549a3bd6e6cfd6b0e4e416c9e6fb93523675e882e0d81ec955a58a5e85678',
           note: 'Preserves local data on upgrade; includes LAN sync and real-time update push.',
           cta: 'Download for Windows',
@@ -1247,7 +1271,7 @@ export const CONTENT = {
           osKey: 'mac-arm',
           platform: 'macOS Apple Silicon (M1–M6)',
           arch: 'arm64 · DMG · 166.0 MB',
-          file: 'Sparkseed-0.10.3-mac-arm64.dmg',
+          file: 'Sparkseed-0.10.4-mac-arm64.dmg',
           altHref: LINKS.macArmZip,
           altSize: '176.5 MB',
           sha256: '9ffc57a0948e23f333a99afb281e1be306f3de757070eab5eb9b6ae8b0ba4084',
@@ -1261,7 +1285,7 @@ export const CONTENT = {
           osKey: 'mac-x64',
           platform: 'macOS Intel',
           arch: 'x64 · DMG · 169.3 MB',
-          file: 'Sparkseed-0.10.3-mac-x64.dmg',
+          file: 'Sparkseed-0.10.4-mac-x64.dmg',
           altHref: LINKS.macX64Zip,
           altSize: '181.1 MB',
           sha256: 'fd2857748c48980f813b6f7091736a4337082860db7317e21741e2028912e07c',
@@ -1276,8 +1300,8 @@ export const CONTENT = {
           statKey: 'android',
           osKey: 'android',
           platform: 'Android Phone & Pad',
-          arch: 'APK · build 90 · 20.0 MB',
-          file: 'Sparkseed-Mobile-0.10.3-android-debug.apk',
+          arch: 'APK · build 91 · 20.0 MB',
+          file: 'Sparkseed-Mobile-0.10.4-android-debug.apk',
           sha256: 'a0b6272635995be58fbf03ec3f498b7779c18bfcfaefbcffce2c7ef96f66f924',
           note: 'Standalone API-Key engine with KaTeX math rendering, full-ratio reader, real-time update push & nearby LAN discovery.',
           cta: 'Download Android / Pad APK',
@@ -1289,7 +1313,7 @@ export const CONTENT = {
           osKey: 'ios',
           platform: 'iPhone / iPad Native IPA',
           arch: 'IPA (Unsigned) · 16.4 MB',
-          file: 'Sparkseed-Mobile-0.10.3-ios-unsigned.ipa',
+          file: 'Sparkseed-Mobile-0.10.4-ios-unsigned.ipa',
           sha256: 'b9cfd1dc8f174f40b5673bf7e0d10d82852fe01ca2a2d04c0df69069e73bb44d',
           note: 'Native Capacitor iOS package with LAN sync & QR permissions. Sideload via Sideloadly, AltStore, or TrollStore.',
           cta: 'Download iOS IPA',
@@ -1301,7 +1325,7 @@ export const CONTENT = {
           osKey: 'ios',
           platform: 'iPad / iPhone Universal PWA',
           arch: 'PWA ZIP · 15.6 MB',
-          file: 'Sparkseed-Mobile-0.10.3-PWA.zip',
+          file: 'Sparkseed-Mobile-0.10.4-PWA.zip',
           sha256: '2bdcf486b8bef6653c0db948814f728d6673fc067a7f9229f431d6c984fabcdf',
           note: 'No signing required. Add to Home Screen via Safari for offline use with LAN sync and direct transfer bundles.',
           cta: 'Download PWA Package',
@@ -1310,7 +1334,7 @@ export const CONTENT = {
         },
       ],
       verifyLinks: [
-        { label: 'v0.10.3 source ZIP', href: LINKS.source, statKey: 'source' },
+        { label: 'v0.10.4 source ZIP', href: LINKS.source, statKey: 'source' },
         { label: 'Windows SHA-256', href: LINKS.winChecksums },
         { label: 'macOS SHA-256', href: LINKS.macChecksums },
         { label: 'iOS SHA-256', href: LINKS.iosChecksums },
@@ -1323,7 +1347,7 @@ export const CONTENT = {
         },
         {
           title: 'Install unsigned iOS IPA (Sideloadly / AltStore)',
-          note: 'Connect iPhone/iPad via USB, drop Sparkseed-Mobile-0.10.3-ios-unsigned.ipa into Sideloadly (Win/Mac) with your Apple ID, then trust the profile in Settings → General → VPN & Device Management.',
+          note: 'Connect iPhone/iPad via USB, drop Sparkseed-Mobile-0.10.4-ios-unsigned.ipa into Sideloadly (Win/Mac) with your Apple ID, then trust the profile in Settings → General → VPN & Device Management.',
         },
         {
           title: 'Serve the offline PWA zip locally',
@@ -1364,7 +1388,7 @@ export const CONTENT = {
       ],
     },
     footer: {
-      tagline: 'Sparkseed v0.10.3',
+      tagline: 'Sparkseed v0.10.4',
       license: 'Open Core (AGPL-3.0 / Commercial)',
       sub: '100% Local-First · Windows, macOS, Android Phone & Tablet',
       links: [
